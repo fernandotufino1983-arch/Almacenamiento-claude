@@ -39,7 +39,7 @@ La calculadora es una **estimación**: usa la última remuneración como base de
 
 ## Formato de los escritos en Word
 
-Todo escrito se entrega en Word con el formato del estudio Jurix Global. Ese formato lleva el logo (`assets/logo-jurix-global.png`) en el encabezado, letra Bookman Old Style 11, párrafos justificados, y títulos y subtítulos en negrita:
+Todo escrito se entrega en Word con el formato del estudio Jurix Global. Ese formato lleva el logo (`assets/logo-jurix-global.png`) en el encabezado, letra Bookman Old Style 11, pie de página con los datos de contacto del estudio, párrafos justificados, y títulos y subtítulos en negrita:
 
 ```bash
 python3 .claude/skills/derecho-laboral-ecuador/scripts/generar_docx.py casos/<caso>/escrito.md casos/<caso>/ESCRITO.docx

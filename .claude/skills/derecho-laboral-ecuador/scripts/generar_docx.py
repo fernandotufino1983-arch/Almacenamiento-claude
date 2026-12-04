@@ -19,6 +19,10 @@ from docx.shared import Cm, Pt, RGBColor
 
 FUENTE = "Bookman Old Style"
 LOGO = Path(__file__).resolve().parent.parent / "assets" / "logo-jurix-global.png"
+PIE = [
+    "legal@tufinoconsultores.com  |  www.jurixglobal.oddo.com",
+    "(593) 098 780 4294 / 098 999 6634  |  Parque Empresarial NEXUS",
+]
 SUBTITULOS = {"Prueba documental", "Prueba testimonial", "Exhibición", "Prueba pericial",
               "Declaración de parte", "Inspección judicial"}
 
@@ -74,7 +78,31 @@ def formatear(ruta, subtitulos):
         p.text = ""
         p.alignment = WD_ALIGN_PARAGRAPH.CENTER
         p.add_run().add_picture(str(LOGO), width=Cm(5.5))
+        pie = seccion.footer
+        pie.is_linked_to_previous = False
+        for i, linea in enumerate(PIE):
+            q = pie.paragraphs[0] if i == 0 and pie.paragraphs else pie.add_paragraph()
+            q.text = ""
+            q.alignment = WD_ALIGN_PARAGRAPH.CENTER
+            q.paragraph_format.space_before = Pt(0)
+            q.paragraph_format.space_after = Pt(0)
+            if i == 0:
+                borde_superior(q)
+            r = q.add_run(linea)
+            r.font.name = FUENTE
+            fijar_fuente(r._element)
+            r.font.size = Pt(8)
+            r.font.color.rgb = RGBColor(0x1F, 0x2A, 0x44)
     doc.save(ruta)
+
+
+def borde_superior(p):
+    ppr = p._p.get_or_add_pPr()
+    bdr = ppr.makeelement(qn("w:pBdr"), {})
+    top = bdr.makeelement(qn("w:top"), {qn("w:val"): "single", qn("w:sz"): "6",
+                                        qn("w:space"): "4", qn("w:color"): "1F4E9C"})
+    bdr.append(top)
+    ppr.append(bdr)
 
 
 def main():
