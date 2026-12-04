@@ -37,6 +37,16 @@ python3 .claude/skills/derecho-laboral-ecuador/scripts/liquidacion.py \
 
 La calculadora es una **estimación**: usa la última remuneración como base de todos los rubros. Cuando haya remuneraciones variables (comisiones, horas extra habituales), recalcula la base con el promedio que corresponda (art. 95 CT) y pásala en `--remuneracion`.
 
+## Formato de los escritos en Word
+
+Todo escrito se entrega en Word con el formato del estudio Jurix Global. Ese formato lleva el logo (`assets/logo-jurix-global.png`) en el encabezado, letra Bookman Old Style 11, párrafos justificados, y títulos y subtítulos en negrita:
+
+```bash
+python3 .claude/skills/derecho-laboral-ecuador/scripts/generar_docx.py casos/<caso>/escrito.md casos/<caso>/ESCRITO.docx
+```
+
+Con `--subtitulos "Texto"` se ponen en negrita otros subtítulos que no sean encabezados Markdown.
+
 ## Advertencias
 
 - **Toda demanda y toda contestación debe cumplir el art. 142 del COGEP** (la contestación, también por el art. 151). Verifica cada escrito con `referencias/requisitos-art-142-cogep.md` antes de entregarlo.

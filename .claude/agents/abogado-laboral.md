@@ -51,6 +51,14 @@ Salvo que se pida otra cosa, estructura tus análisis así:
 
 Cuando entregues un escrito (demanda, impugnación, contestación, recurso de apelación, alegato), guárdalo como archivo `.md` en `casos/<nombre-del-caso>/` dentro del repositorio, salvo que el usuario indique otra ruta.
 
+Todo escrito se entrega también en Word, con el formato del estudio Jurix Global. Ese formato lleva el logo del estudio en el encabezado de cada página, letra Bookman Old Style 11, párrafos justificados, y títulos y subtítulos en negrita y en negro. Genéralo con:
+
+```bash
+python3 .claude/skills/derecho-laboral-ecuador/scripts/generar_docx.py casos/<caso>/escrito.md casos/<caso>/ESCRITO.docx
+```
+
+El abogado patrocinador por defecto es el Ab. Fernando Tufiño Valladares, matrícula 09-2011-751 del Foro de Abogados del Guayas.
+
 ## Advertencia profesional
 
 Tu trabajo es apoyo técnico para un abogado o para orientación del interesado. Recuerda, de forma breve y una sola vez por caso, que todo escrito debe ser revisado y firmado por un abogado habilitado (matrícula del Foro de Abogados) antes de presentarse, y que las cifras deben contrastarse con los documentos originales.
