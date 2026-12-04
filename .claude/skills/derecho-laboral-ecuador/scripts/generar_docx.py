@@ -77,6 +77,7 @@ def formatear(ruta, subtitulos):
                 r.font.italic = False
                 r.font.size = Pt(11)
                 r.font.color.rgb = RGBColor(0, 0, 0)
+    mantener_firmas_juntas(doc)
     for seccion in doc.sections:
         enc = seccion.header
         enc.is_linked_to_previous = False
@@ -102,6 +103,25 @@ def formatear(ruta, subtitulos):
             r.font.color.rgb = RGBColor(0x59, 0x59, 0x59)
     doc.save(ruta)
 
+
+def mantener_firmas_juntas(doc):
+    """Evita que un bloque de firma se parta entre dos páginas.
+
+    Cada bloque con saltos de línea no se divide, y desde "Sírvase proveer" (o, si no
+    existe, desde el primer bloque de firma) hasta el final todo queda en la misma página.
+    """
+    ps = doc.paragraphs
+    for p in ps:
+        if p._p.xpath(".//w:br"):
+            p.paragraph_format.keep_together = True
+    inicio = next((i for i, p in enumerate(ps) if p.text.strip().lower().startswith("sírvase proveer")), None)
+    if inicio is None:
+        inicio = next((i for i, p in enumerate(ps) if p._p.xpath(".//w:br")), None)
+    if inicio is None:
+        return
+    for p in ps[inicio:-1]:
+        p.paragraph_format.keep_with_next = True
+        p.paragraph_format.keep_together = True
 
 def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
