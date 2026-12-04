@@ -24,6 +24,7 @@ PIE = [
     "Ab. Mario Fernando Tufiño Valladares",
     "abg.tufino@outlook.com",
     "fernandotufino@hotmail.com",
+    "Telf.: 0987804294 / 0989996634",
     "TikTok: @jurixglobal",
 ]
 SUBTITULOS = {"Prueba documental", "Prueba testimonial", "Exhibición", "Prueba pericial",

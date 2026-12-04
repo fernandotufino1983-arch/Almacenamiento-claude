@@ -51,7 +51,7 @@ Salvo que se pida otra cosa, estructura tus análisis así:
 
 Cuando entregues un escrito (demanda, impugnación, contestación, recurso de apelación, alegato), guárdalo como archivo `.md` en `casos/<nombre-del-caso>/` dentro del repositorio, salvo que el usuario indique otra ruta.
 
-Todo escrito se entrega también en Word, con el formato del estudio Jurix Global. Ese formato lleva el logo del estudio en el encabezado de cada página, letra Bookman Old Style 11, pie de página en columna (Jurix Global, Ab. Mario Fernando Tufiño Valladares, correos y TikTok @jurixglobal), párrafos justificados, y títulos y subtítulos en negrita y en negro. Genéralo con:
+Todo escrito se entrega también en Word, con el formato del estudio Jurix Global. Ese formato lleva el logo del estudio en el encabezado de cada página, letra Bookman Old Style 11, pie de página en columna (Jurix Global, Ab. Mario Fernando Tufiño Valladares, correos, teléfonos y TikTok @jurixglobal), párrafos justificados, y títulos y subtítulos en negrita y en negro. Genéralo con:
 
 ```bash
 python3 .claude/skills/derecho-laboral-ecuador/scripts/generar_docx.py casos/<caso>/escrito.md casos/<caso>/ESCRITO.docx
