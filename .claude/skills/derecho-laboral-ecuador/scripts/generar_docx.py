@@ -20,8 +20,11 @@ from docx.shared import Cm, Pt, RGBColor
 FUENTE = "Bookman Old Style"
 LOGO = Path(__file__).resolve().parent.parent / "assets" / "logo-jurix-global.png"
 PIE = [
-    "JURIX GLOBAL - Asesoría Legal & Financiera - Ab. Mario Fernando Tufiño Valladares - "
-    "abg.tufino@outlook.com - fernandotufino@hotmail.com",
+    "JURIX GLOBAL - Asesoría Legal & Financiera",
+    "Ab. Mario Fernando Tufiño Valladares",
+    "abg.tufino@outlook.com",
+    "fernandotufino@hotmail.com",
+    "TikTok: @jurixglobal",
 ]
 SUBTITULOS = {"Prueba documental", "Prueba testimonial", "Exhibición", "Prueba pericial",
               "Declaración de parte", "Inspección judicial"}
@@ -78,6 +81,8 @@ def formatear(ruta, subtitulos):
         p.text = ""
         p.alignment = WD_ALIGN_PARAGRAPH.CENTER
         p.add_run().add_picture(str(LOGO), width=Cm(5.5))
+        seccion.bottom_margin = Cm(3.3)
+        seccion.footer_distance = Cm(0.8)
         pie = seccion.footer
         pie.is_linked_to_previous = False
         for i, linea in enumerate(PIE):
@@ -90,6 +95,7 @@ def formatear(ruta, subtitulos):
             r.font.name = FUENTE
             fijar_fuente(r._element)
             r.font.size = Pt(8)
+            r.font.bold = i == 0
             r.font.color.rgb = RGBColor(0x59, 0x59, 0x59)
     doc.save(ruta)
 
