@@ -66,7 +66,9 @@ def formatear(ruta, subtitulos):
     for i, p in enumerate(parrafos(doc)):
         titulo = p.style.name.startswith("Heading") or p.text.strip() in subtitulos or i == 0
         if not p.style.name.startswith("Heading"):
-            p.alignment = WD_ALIGN_PARAGRAPH.JUSTIFY
+            # Con saltos de línea (bloques de firma) se alinea a la izquierda: justificado estira cada línea
+            con_saltos = p._p.xpath(".//w:br")
+            p.alignment = WD_ALIGN_PARAGRAPH.LEFT if con_saltos else WD_ALIGN_PARAGRAPH.JUSTIFY
         for r in p.runs:
             r.font.name = FUENTE
             fijar_fuente(r._element)
