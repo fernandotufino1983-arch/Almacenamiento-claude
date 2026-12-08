@@ -3,9 +3,9 @@
 Todos los escritos e informes se generan en Word con:
 
 - **Encabezado:** logo de Jurix Global (`logo-jurix-global.png`), centrado.
-- **Pie de página:** `Tel: 0987804294 • abg.tufino@outlook.com • fernandotufino@hotmail.com`
+- **Pie de página** (centrado, Arial 8 negrita, gris): JURIX GLOBAL - Asesoría Legal & Financiera / Ab. Mario Fernando Tufiño Valladares / abg.tufino@outlook.com / fernandotufino@hotmail.com / Telf.: 0987804294 / 0989996634 / TikTok: @jurixglobal
 - **Numeración:** "Página X de Y" en cada página.
-- Formato: A4, Times New Roman 12, texto justificado, interlineado 1,5.
+- Formato: tamaño carta, márgenes 2,54 cm superior y 3,17 cm laterales, Arial 12, texto justificado, interlineado 1,5.
 
 ## Uso
 

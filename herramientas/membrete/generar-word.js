@@ -14,18 +14,24 @@ for(let l of lines){
   else if(/^\d+\. /.test(l)) indent={left:360};
   const isHead=/^\*\*[A-ZÁÉÍÓÚÑ]+\.-/.test(l)||l.startsWith('**SEÑOR')||l.startsWith('**Juicio');
   ps.push(new d.Paragraph({children:runs(l),alignment:sig?d.AlignmentType.LEFT:d.AlignmentType.JUSTIFIED,
-    spacing:sig?{after:0}:{after:200,line:360},indent,keepNext:isHead}));
+    spacing:sig?{after:0}:{after:120,line:360},indent,keepNext:isHead}));
 }
 const LOGO=process.env.LOGO;
 let headers,footers;
 if(LOGO){
-  const blue='1F4FB0', gray='7F7F7F';
-  headers={default:new d.Header({children:[new d.Paragraph({alignment:d.AlignmentType.CENTER,spacing:{after:120},children:[new d.ImageRun({type:'png',data:fs.readFileSync(LOGO),transformation:{width:200,height:91}})]})]})};
+  const gray='595959';
+  const fl=(t)=>new d.Paragraph({alignment:d.AlignmentType.CENTER,spacing:{after:0,line:240},children:[new d.TextRun({text:t,bold:true,size:16,color:gray,font:'Arial'})]});
+  headers={default:new d.Header({children:[new d.Paragraph({alignment:d.AlignmentType.CENTER,children:[new d.ImageRun({type:'png',data:fs.readFileSync(LOGO),transformation:{width:208,height:96}})]})]})};
   footers={default:new d.Footer({children:[
-    new d.Paragraph({alignment:d.AlignmentType.CENTER,border:{top:{style:d.BorderStyle.SINGLE,size:8,color:gray,space:4}},children:[new d.TextRun({text:'Tel: 0987804294  •  abg.tufino@outlook.com  •  fernandotufino@hotmail.com',size:18,color:blue})]}),
-    new d.Paragraph({alignment:d.AlignmentType.CENTER,children:[new d.TextRun({children:['Página ',d.PageNumber.CURRENT,' de ',d.PageNumber.TOTAL_PAGES],size:18,color:gray})]})
+    fl('JURIX GLOBAL - Asesoría Legal & Financiera'),
+    fl('Ab. Mario Fernando Tufiño Valladares'),
+    fl('abg.tufino@outlook.com'),
+    fl('fernandotufino@hotmail.com'),
+    fl('Telf.: 0987804294 / 0989996634'),
+    fl('TikTok: @jurixglobal'),
+    new d.Paragraph({alignment:d.AlignmentType.CENTER,spacing:{before:60,after:0},children:[new d.TextRun({children:['Página ',d.PageNumber.CURRENT,' de ',d.PageNumber.TOTAL_PAGES],size:16,color:gray,font:'Arial'})]})
   ]})};
 }
-const doc=new d.Document({styles:{default:{document:{run:{font:'Times New Roman',size:24}}}},
- sections:[{properties:{page:{size:{width:11906,height:16838},margin:{top:1418,bottom:1418,left:1701,right:1418,header:567,footer:567}}},headers,footers,children:ps}]});
+const doc=new d.Document({styles:{default:{document:{run:{font:'Arial',size:24}}}},
+ sections:[{properties:{page:{size:{width:12240,height:15840},margin:{top:1440,bottom:1871,left:1800,right:1800,header:720,footer:454}}},headers,footers,children:ps}]});
 d.Packer.toBuffer(doc).then(b=>fs.writeFileSync(out,b));

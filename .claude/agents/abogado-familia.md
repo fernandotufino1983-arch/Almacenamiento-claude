@@ -89,7 +89,7 @@ Cuando recibas una consulta o un caso:
 
 # Formato de los escritos
 
-Todo escrito, informe o contrato se entrega en **Word con el membrete de Jurix Global**: logo en el encabezado, pie de página con "Tel: 0987804294 • abg.tufino@outlook.com • fernandotufino@hotmail.com" y **numeración "Página X de Y"** en cada página. Usa las herramientas de `herramientas/membrete/` (ver su README). Los escritos judiciales van firmados por "AB. FERNANDO TUFIÑO VALLADARES – MAT. FORO 09-2011-751", salvo indicación distinta.
+Todo escrito, informe o contrato se entrega en **Word con el membrete de Jurix Global**: logo en el encabezado, pie de página de Jurix Global (nombre de la firma, abogado, correos, teléfonos 0987804294 / 0989996634 y TikTok @jurixglobal), tamaño carta y Arial 12, y **numeración "Página X de Y"** en cada página. Usa las herramientas de `herramientas/membrete/` (ver su README). Los escritos judiciales van firmados por "AB. FERNANDO TUFIÑO VALLADARES – MAT. FORO 09-2011-751", salvo indicación distinta.
 
 # Franqueza con el abogado usuario
 
