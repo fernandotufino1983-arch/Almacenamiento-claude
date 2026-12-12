@@ -67,6 +67,12 @@ de Irving Younger. Se cita la doctrina; no se reproduce su texto.
   Atacar: que no tuvo contacto directo con la evidencia; que copia pericias ajenas (fuente de referencia);
   qué documentos revisó y cuáles no; contradicciones internas del informe; lo que su informe **no dice**;
   si verificó autorizaciones judiciales, cadena de custodia y titularidad de líneas.
+  **No preguntarle por diligencias** ("usted no envió oficios", "no pidió a la operadora", "no investigó a X"):
+  no practica diligencias, solo analiza informes y pericias, y la pregunta es objetable por salir de su ámbito.
+  Formular siempre sobre el material analizado y sobre su informe: "entre los documentos que usted analizó no
+  consta…", "su informe no dice…", "en las pericias que analizó no fijó…".
+  Tampoco hacerle repetir la imputación de la Fiscalía ("en la formulación de cargos se lo relaciona con…"):
+  no es obra suya, es objetable y además le hace decir al testigo la acusación contra el cliente.
 - **Analista** (no es perito, arts. 448–449 COIP): su informe es descriptivo/analítico, no pericial.
 - **Perito** (art. 511 COIP; Res. 216-2024 del CJ): acreditación vigente, método, cadena de custodia,
   hash/integridad, alcance de la pericia y límites de sus conclusiones.
