@@ -17,6 +17,9 @@ de Irving Younger. Se cita la doctrina; no se reproduce su texto.
 5. **Identificar el objeto sin ambigüedad.** La primera vez que se menciona una evidencia se describe completa
    (marca, color, modelo, IMEI, cadena de custodia, foja); después se usa siempre el mismo nombre corto
    ("el teléfono Redmi").
+   **Nunca referencias genéricas** ("ese dispositivo", "esa pericia", "ese número", "esos documentos"): en cada
+   pregunta se nombra el documento por su número (p. ej., "el Informe Técnico Pericial DCG…") y el número
+   telefónico completo. Cada pregunta debe entenderse sola, sin depender de la anterior.
 6. **Saber la respuesta antes de preguntar.** Si no se sabe qué responderá, no se pregunta, o se formula
    de modo que cualquier respuesta sirva (ver regla 9).
 7. **No discutir con el testigo ni pedirle que acepte la conclusión.** La conclusión se dice en el alegato.
