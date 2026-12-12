@@ -8,3 +8,8 @@ y limitar las preguntas al ámbito de lo que el testigo revisó o hizo.
 
 ## Datos de casos
 No guardar en este repositorio documentos ni datos personales de casos concretos.
+
+## Versiones de documentos entregados
+Cada versión corregida de un documento (banco de preguntas, escrito, informe) reemplaza a la anterior.
+En Drive y en la carpeta de trabajo se guarda solo la versión vigente: al subir la nueva, se envía a la
+papelera la anterior. No dejar copias "anterior", "v2" ni similares.
