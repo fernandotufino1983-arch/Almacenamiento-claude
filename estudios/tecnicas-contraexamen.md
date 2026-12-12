@@ -73,6 +73,11 @@ de Irving Younger. Se cita la doctrina; no se reproduce su texto.
   consta…", "su informe no dice…", "en las pericias que analizó no fijó…".
   Tampoco hacerle repetir la imputación de la Fiscalía ("en la formulación de cargos se lo relaciona con…"):
   no es obra suya, es objetable y además le hace decir al testigo la acusación contra el cliente.
+  **No mezclar actuaciones.** Si el mismo agente también hizo otra actuación (p. ej., el parte de aprehensión),
+  las preguntas sobre el informe se anclan solo a ese informe. Un dato que no consta en el informe (lo hallado en
+  la aprehensión, el teléfono incautado) es impertinente en ese contraexamen: se acredita con el documento o
+  testigo propio y se contrasta en el alegato. Antes de usar un dato, confirmar que está en la foja citada;
+  "testimonio directo" no es una foja.
 - **Analista** (no es perito, arts. 448–449 COIP): su informe es descriptivo/analítico, no pericial.
 - **Perito** (art. 511 COIP; Res. 216-2024 del CJ): acreditación vigente, método, cadena de custodia,
   hash/integridad, alcance de la pericia y límites de sus conclusiones.
