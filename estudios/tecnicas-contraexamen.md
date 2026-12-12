@@ -40,6 +40,27 @@ de Irving Younger. Se cita la doctrina; no se reproduce su texto.
 3. Acreditar la propia teoría del caso con el testigo contrario (hechos favorables que él reconoce).
 4. Obtener reconocimiento de omisiones (lo que no hizo, no revisó, no consta).
 
+## 3-bis. Qué contradicciones usar (criterio del estudio)
+
+- **Descartar los errores de transcripción.** Cédulas cruzadas, un teléfono igual a una cédula, grados o
+  unidades mal copiados, figuras mal numeradas, fechas de títulos que no cuadran, días o fojas mal citados:
+  el testigo responde "error de tipeo", el tribunal lo acepta y el contraexamen solo "rasguña la piel".
+  Además aburren al tribunal.
+- **Usar solo contradicciones de fondo**, las que atacan el corazón del informe:
+  1. **Método aplicado a otros y no al cliente** (verificó certificados, cuentas o unidades de otros procesados,
+     pero no del cliente).
+  2. **La fuente de la prueba contra el cliente** (pericia ajena, teléfono de un tercero, número registrado a
+     nombre de otra persona, fecha anterior a la incautación, el equipo incautado al cliente nunca se analizó).
+  3. **Lo que el propio informe afirma contra lo que el propio informe fija** (dice que el médico X emitió los
+     certificados y el cliente no está en la tabla del médico X).
+  4. **Los elementos del tipo** (en asociación ilícita: ninguna comunicación del cliente con el resto de la
+     supuesta estructura, una sola fecha, ningún beneficio económico).
+  5. **Conclusiones circulares** (el "antecedente" que prueba la asociación es el mismo proceso).
+- **No hacer preguntas de acreditación cuyas respuestas ya se conocen** (designación, fechas del informe, que
+  no es perito, que copia pericias). Solo se usan si son el primer paso necesario de un capítulo de fondo.
+- Con un testigo que escribió poco sobre el cliente, el contraexamen se arma sobre **ese poco** y sobre lo que
+  su informe **no dice** del cliente.
+
 ## 4. Testigos según su tipo
 
 - **Autor de informe investigativo / integrado**: solo declara sobre **lo que revisó y escribió**.
