@@ -6,6 +6,9 @@ preguntas cerradas y sugestivas, un solo hecho por pregunta, citar punto y foja 
 identificar completamente cada evidencia la primera vez (marca, color, modelo, IMEI, cadena de custodia, foja),
 y limitar las preguntas al ámbito de lo que el testigo revisó o hizo.
 
+## Casos con menores de edad
+Cuando declare o sea víctima una niña, niño o adolescente, aplicar además `estudios/testimonio-menores.md`.
+
 ## Datos de casos
 No guardar en este repositorio documentos ni datos personales de casos concretos.
 
