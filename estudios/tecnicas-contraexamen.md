@@ -92,3 +92,88 @@ de Irving Younger. Se cita la doctrina; no se reproduce su texto.
   Las páginas sin número son el **vuelta** de la foja numerada anterior.
 - Preguntas numeradas, agrupadas por capítulo (A, B, C…), con la foja entre paréntesis.
 - Al final: qué capítulos usar si el tiempo es corto y con qué pregunta cerrar.
+
+## 6. Psicología del testimonio y entrevista no coercitiva
+
+Fuentes (se citan, no se reproducen):
+- *Principios sobre Entrevistas Efectivas para Investigación y Recopilación de Información* ("Principios
+  Méndez"), ATI/APT/Centro Noruego de DD. HH., mayo 2021, www.interviewingprinciples.com (en adelante PM, con
+  número de párrafo).
+- B. Vázquez Mezquita, *Manual de Psicología Forense*, Síntesis, Madrid, 2005 (en adelante VM).
+
+### 6.1 Por qué distinguimos: preguntas cerradas al contrario, abiertas al propio
+
+- La pregunta sugestiva **contamina la memoria** del entrevistado (PM 25) y la presión aumenta los relatos
+  falsos (PM 21–24). Por eso:
+  - **En contraexamen** (testigo/perito contrario) se mantienen las reglas de la sección 1: cerradas y
+    sugestivas, porque el objetivo es controlar, no obtener relato.
+  - **Con testigos propios, el cliente en su versión y la víctima/testigo propio**: preguntas abiertas
+    ("cuénteme", "describa", "explique"), luego preguntas de sondeo (quién, qué, dónde, cuándo) para cubrir
+    vacíos, sin interrumpir el relato libre (PM 114–118). El relato narrativo persuade más al juzgador que el
+    "sí/no" (VM, ratificación del perito).
+  - Resúmenes: solo si son exactos; un resumen mal hecho introduce datos que el testigo no dijo (PM 120).
+- Orden recomendado para preparar a un testigo propio (Raskin y Esplin, citado en VM): relato libre →
+  preguntas focalizadas → preguntas directas → hipótesis alternativas. Lo sugestivo, si acaso, al final.
+- Entrevista cognitiva (Fisher y Geiselman, PM 33; VM): reinstaurar el contexto, contarlo todo aunque parezca
+  irrelevante, cambiar el orden del relato, cambiar la perspectiva. Útil para que el propio testigo recupere
+  detalles verificables antes de declarar.
+
+### 6.2 Atacar entrevistas y versiones obtenidas por la policía o la Fiscalía
+
+Capítulos de contraexamen al agente o fiscal que tomó la versión/entrevista (preguntas cerradas):
+- **Registro**: ¿se grabó en audio y video? Si había equipo y no se usó, debía dejarse constancia de por qué
+  (PM 99–100). ¿Se leyó y firmó el acta? ¿Se registraron enmiendas o la negativa a firmar? (PM 129).
+- **Preguntas formuladas**: ¿el acta transcribe las preguntas o solo las respuestas? Si solo hay respuestas,
+  no se puede descartar que fueran sugeridas (PM 25; VM, Lista de Validez).
+- **Conversaciones informales** previas fuera del acta: no deben existir (PM 66). Todo lo "conversado" en el
+  traslado o en el patrullero queda fuera de la entrevista oficial.
+- **Testigo convertido en sospechoso**: si a mitad de la entrevista pasó a ser investigado, debía
+  suspenderse y advertirle sus derechos (PM 127; art. 77 núm. 7 CRE). Lo dicho antes es atacable.
+- **Momento de mostrar la evidencia**: si al testigo se le enseñó la prueba antes de su relato, lo que dijo
+  después puede ser lo que aprendió, no lo que recuerda (PM 97).
+- **Sesgo de confirmación**: el investigador que entra a buscar una confesión interpreta todo como culpa
+  (PM 26). Capítulo: qué hipótesis alternativas no verificó.
+- **Vulnerabilidad**: edad, discapacidad psicosocial o intelectual, estado de salud o consumo, falta de
+  abogado (PM 27, 80–85, 91, Principio 3).
+- **Lenguaje no verbal**: ningún agente ni perito puede concluir que alguien miente por nerviosismo, mirada o
+  gestos; no es un indicador fiable (PM 28; VM). Pregunta tipo: "Usted no cuenta con ningún método validado
+  que le permita afirmar que un gesto indica mentira, ¿verdad?".
+- **Exclusión**: la declaración obtenida con coacción, amenaza, engaño sobre la prueba o promesa de
+  beneficios es prueba ilícita (art. 76 núm. 4 CRE; art. 454 núm. 6 COIP; PM 38–39). Se plantea en la
+  audiencia preparatoria de juicio y se reitera en el alegato.
+
+### 6.3 Contraexamen del perito psicólogo (y del trabajador social)
+
+Base: art. 511 COIP (deberes del perito) y VM (estructura y límites del informe pericial).
+- **Estructura del informe**: objetivo, metodología, resultados, conclusiones. Si falta la metodología o no
+  se identifican los instrumentos aplicados, el informe **no es replicable** (VM).
+- **Regla de mínima inferencia** (VM: "máxima observación, media descripción, mínima inferencia"): capítulo
+  para cada conclusión que va más allá de lo observado.
+- **Límites temporales**: las conclusiones valen para el momento de la evaluación; el perito no vio el hecho
+  y no puede establecer causalidad con un hecho concreto solo por el relato del evaluado.
+- **No invade la función del juez**: el perito no se pronuncia sobre si el hecho ocurrió, sobre la
+  credibilidad jurídica ni sobre la responsabilidad penal (VM).
+- **Violencia psicológica (art. 157 COIP)**: la afectación debe acreditarse con indicadores clínicos
+  objetivos, no solo con lo que la persona dice sentir. Distinguir conflicto o mala relación de violencia
+  (VM, malos tratos). Preguntas: qué test aplicó, si estaban baremados para Ecuador, si exploró otras causas
+  del malestar (conflicto patrimonial, procesos judiciales previos, duelo, otros estresores), si entrevistó
+  a terceros o revisó documentos.
+- **Simulación y ganancia secundaria**: ¿aplicó alguna escala o criterio de detección de simulación? ¿Existía
+  un interés económico o procesal para el evaluado? (VM, simulación; "neurosis de renta").
+- **Credibilidad del testimonio (SVA/CBCA)** (VM): fue diseñado para menores en delitos sexuales; en adultos
+  no hay método sistemático validado. El CBCA no es aplicable si la entrevista fue con preguntas cerradas o
+  sugestivas o no se grabó. Lista de Validez para el capítulo: adecuación de la entrevista, preguntas
+  sugestivas o coercitivas, **motivos para denunciar en falso**, contexto de la primera revelación,
+  consistencia con otras declaraciones y con la evidencia.
+- **Motivo para denunciar en falso**: disputas de custodia, herencias, bienes o deudas entre familiares
+  (VM, Gardner y Lista de Validez). Capítulo cerrado: ¿conocía el perito el conflicto? ¿lo consignó en el
+  informe? ¿lo valoró como hipótesis alternativa?
+
+### 6.4 Preparación de la versión del propio cliente
+
+- Ensayar con preguntas abiertas; que cuente los hechos con sus propias palabras y en orden cronológico.
+- Respuestas breves a preguntas cerradas del fiscal; no especular ni rellenar vacíos de memoria ("no
+  recuerdo" es una respuesta válida).
+- Exigir que el acta recoja las preguntas, leerla completa antes de firmar y pedir que se corrija lo que no
+  corresponda (PM 129). El abogado puede pedir constancia de cualquier pregunta sugestiva o de la falta de
+  grabación.
