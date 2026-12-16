@@ -273,6 +273,73 @@ Peculado / Cohecho / Concusión           Enriquecimiento        Lavado de activ
 7. ¿Puede un familiar que no es servidor público responder por enriquecimiento ilícito? ¿Qué norma lo permite?
 8. ¿Es delito que un alcalde contrate con la empresa de un pariente si la obra se ejecutó a precio de mercado?
 
+## 14. Cómo investiga la Fiscalía el patrimonio: el *Manual estratégico de investigación financiera y patrimonial* (PADF-OEA/INL, con la Unidad contra el Lavado de Activos de la FGE)
+
+Es el manual con el que se capacita a fiscales, agentes y analistas en Ecuador. Fija el estándar que la propia Fiscalía se impone; el defensor lo usa para medir el informe financiero o la pericia contra ese estándar. Síntesis, no reproducción; citar por capítulo.
+
+### 14.1. Lo que el manual admite y sirve a la defensa
+
+1. **No todo patrimonio grande es ilícito** (cap. III.1.4). Antes de imputar lavado, el investigador debe identificar las fuentes lícitas: salarios e IESS, herencias, donaciones, premios, seguros. Si el informe no las agotó, la conclusión de "desbalance" está incompleta.
+2. **Mezcla de capitales** (cap. III.1.4 y glosario). El manual reconoce que lo lícito y lo ilícito pueden convivir. La pericia debe separar cuánto es de cada origen; si no lo hace, no puede afirmar que el bien entero es producto del delito.
+3. **No todo el dinero de una organización se lava** (cap. II.2). Pagos a proveedores, logística o gastos no son, por sí, actos de lavado. Útil contra la acumulación automática de lavado sobre el delito precedente.
+4. **Visión periférica = riesgo de visión de túnel**. El manual exhorta a "pensar mal" de lo que parece normal (cap. V.3). En juicio, eso es sesgo de confirmación: preguntar qué hipótesis alternativas descartó el analista y con qué documento.
+5. **El caso de la absolución por mala planificación** (cap. II.3, ejemplo): se investigó a la persona equivocada y el objeto no estaba definido. Ilustra para el alegato que sin objeto y período delimitados la investigación no prueba nada.
+6. **Alcance temporal y material** (cap. II.3 y VII). Debe fijarse período (antes, durante y después del hecho) y objeto. Atacar: período arbitrario, cuentas pedidas solo de un tramo, personas excluidas sin razón.
+7. **Fuentes confiables** (cap. IV.1): la fuente debe indicar sus propias fuentes, razonar de forma comprensible, no copiar prensa o internet y contrastar perspectivas. Si el informe se apoya en noticias, redes o informantes sin soporte, no cumple el estándar del propio manual.
+8. **Registros informales** (cap. V.1): cuadernos y anotaciones se admiten como evidencia, pero el manual exige contrastarlos con documentación bancaria y registral. Si no se contrastaron, son solo papeles.
+9. **Prueba indiciaria** (cap. V.2): el indicio no habla por sí mismo; vale solo por su relación con la hipótesis del caso y una regla de experiencia. En el ejemplo del propio manual, la analista no logró vincular origen y destino de los fondos. Exigir al perito que diga cuál es la regla de experiencia y qué hecho base está probado por documento.
+10. **Contabilidad no llevada en debida forma** (cap. V.2): pierde valor probatorio. Vale para ambos lados: si la Fiscalía usa la contabilidad del procesado, verificar que esté completa y autorizada; si el informe se basa en registros parciales, señalarlo.
+11. **Hallazgos de inteligencia** (glosario, "inteligencia financiera"): la inteligencia orienta, pero luego hay que pedir la información "de forma oficial". Un informe de la UAFE no es prueba del origen ilícito; hay que preguntar qué se obtuvo después por vía judicial.
+
+### 14.2. Métodos de acreditación indirecta (cap. VI) y su punto débil
+
+| Método | Qué hace | Cómo atacarlo |
+|---|---|---|
+| Del efectivo | Estima el efectivo disponible o manejado | Es una estimación; el manual admite que "resulta difícil determinar una cifra precisa". Pedir la base de cada cifra. |
+| Ingreso/gasto (gastos de contado) | Compara ingresos lícitos con gastos | Si no se cargaron todas las fuentes lícitas (14.1.1), el saldo "no justificado" es artificial. ¿Incluyó préstamos, ventas de bienes, ingresos familiares? |
+| Patrimonio neto (*net worth*) | Compara el patrimonio de un período con otros | Solo muestra el cierre de cada período; depende de declaraciones tributarias completas. Verificar avalúos (costo vs. mercado) y deudas omitidas. |
+
+El manual reconoce que no se justifican todos los gastos, "sino los más representativos": preguntar quién decidió cuáles y con qué criterio.
+
+Procedimientos de acreditación directa que el perito debió aplicar (cap. VI.2): vinculación de personas y bienes por movimientos, análisis transaccional, flujo de origen y destino, cruce con información no financiera. Técnicas (verbales, oculares, documentales y escritas): rastreo, conciliación, comprobación, cálculo, confirmaciones, certificaciones y tabulaciones. Pregunta tipo: "Usted no realizó la conciliación entre X y Y, ¿verdad?".
+
+### 14.3. Estándar del dictamen pericial financiero (cap. VII)
+
+El propio manual dice que **el dictamen no tipifica delitos**: solo describe qué pasó, cómo, dónde, quién y por qué monto. Todo perito o analista que concluya "lavado", "origen ilícito" o "testaferro" excede su función.
+
+Estructura que exige: portada, antecedentes, objetivos fijados por el requirente, alcance temporal y material, **limitaciones**, metodología, resultados y conclusiones. Cada omisión es una pregunta de contraexamen:
+
+- Objetivos: ¿los fijó el fiscal por escrito? ¿Cuáles? ¿Se respondió algo que no se preguntó?
+- Alcance: ¿qué período?, ¿se "amplió cuando se consideró necesario" sin decir por qué?
+- Fuentes: ¿listó cada documento base?, ¿fojas?
+- Limitaciones: si no obtuvo información (cuentas, extranjero, SRI), debió decirlo y **limitar su opinión o abstenerse**. Conclusiones categóricas sin documentación completa contradicen el manual.
+- Metodología: ¿cuál de los tres métodos aplicó?, ¿por qué ese y no otro?
+- Soporte: ¿adjuntó anexos (hojas de análisis, tabulaciones)?, ¿son replicables?
+- Objetividad e imparcialidad: el manual las exige en todo el informe, en especial en las conclusiones.
+
+Diferencia entre perito contable tradicional (auditoría de cumplimiento) y auditor forense: preguntar la formación real del perito y si es contador o auditor con experiencia en estos métodos (cap. VII).
+
+### 14.4. Programa Metodológico de Investigación Financiera (PMIF)
+
+El manual dice que el analista elabora un PMIF que deja **registro histórico** de lo hecho y de si se agotó o no cada tarea (cap. V). Pedirlo en la etapa de evaluación (acceso al expediente fiscal): si no existe, no hay forma de verificar qué se investigó y qué se omitió; si existe, revela tareas pendientes y líneas descartadas.
+
+### 14.5. Documentos bancarios y registrales: qué revisar (cap. VIII)
+
+- **Estados de cuenta**: las siglas varían por banco; el manual recomienda pedir su significado. Si el perito interpretó siglas sin certificación del banco, la lectura es suya.
+- **Cheques**: anverso y reverso, endosos, fecha de emisión frente a fecha de cobro.
+- **Apertura de cuenta y registro de firmas**: tipo de firma (individual, conjunta, indistinta). Atacar la atribución a quien no tenía firma.
+- **Comprobantes de depósito**: quién depositó realmente (firma, cédula del depositante), no solo el titular.
+- **Escrituras de compraventa**: el valor debe aparecer como egreso del comprador e ingreso del vendedor. Si el perito no rastreó el pago, no sabe quién pagó.
+- **Información completa**: el manual pide expedientes bancarios completos, incluidas cuentas canceladas, antes, durante y después. Información parcial = conclusión parcial.
+
+### 14.6. Usos
+
+- **Contraexamen** de analistas UAFE, peritos contables y agentes de investigación financiera: banco de preguntas a partir de 14.1–14.5, siempre conforme a `estudios/tecnicas-contraexamen.md` (citar punto y foja del informe).
+- **Alegato**: el estándar viene del manual con que se capacita a la propia Fiscalía; su incumplimiento quita fiabilidad a la prueba.
+- **Libro *¿De dónde salió el dinero?***: marco del método de la Fiscalía (fuentes lícitas, mezcla de capitales, métodos indirectos, dictamen) para el capítulo metodológico y la Parte III de litigación.
+
+Cita: PADF-OEA, con apoyo de INL, *Manual estratégico de investigación financiera y patrimonial*, Proyecto de creación de capacidades del sector judicial ecuatoriano, en coordinación con la Unidad contra el Lavado de Activos de la FGE (s. f.).
+
 ## Fuentes y normas por verificar
 - Constitución de la República, arts. 76, 77 y 233.
 - COIP, arts. 3, 13, 16.4, 26, 28.1, 46, 49, 278 a 289, 297, 317 a 319. Verifícalos en el texto vigente tras la reforma anticorrupción de 2021 y las posteriores.
