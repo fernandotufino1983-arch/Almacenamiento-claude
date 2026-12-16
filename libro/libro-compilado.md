@@ -2918,6 +2918,14 @@ Y una regla que no tiene excepciones: **el cliente no rinde versión sin haber p
 
 Recordemos también lo que expliqué en el capítulo 4: el silencio no es un indicio de culpabilidad, pero una explicación que se ofrece y luego no se prueba puede debilitar la defensa. Si la explicación no está documentada, a veces es mejor no darla todavía.
 
+Si el cliente decide rendir la versión, la defensa debe cuidar también la forma en que se recibe. Los Principios sobre Entrevistas Efectivas para Investigación y Recopilación de Información, conocidos como Principios Méndez (2021), recogen el estándar internacional de la entrevista no coercitiva. De ellos salen cuatro reglas que el abogado puede exigir durante la diligencia o, si no se cumplieron, usar después:
+- **No hay conversaciones informales.** Fuera de la entrevista oficial, el investigador solo puede preguntar los datos personales necesarios para el trámite (párr. 66). Lo que un agente diga haber escuchado del cliente "en confianza", en el traslado o en el pasillo, no tiene cabida en el proceso.
+- **La grabación.** La entrevista debe registrarse, de preferencia en video; si el equipo estaba disponible y no se usó, deben constar las razones (párrs. 98-100).
+- **El momento de mostrar la prueba.** Si el investigador exhibe los documentos demasiado pronto, lo que el entrevistado diga después puede reflejar lo que aprendió en la entrevista y no lo que recuerda (párr. 97). Una versión construida a partir de lo que el agente fue mostrando vale poco como prueba de cargo.
+- **El acta.** El entrevistado y su abogado deben revisar el registro escrito, firmarlo y recibir una copia; las correcciones y la negativa a firmar deben constar (párr. 129).
+
+A ello se suma una regla especialmente útil en el lavado, donde la Fiscalía suele citar a familiares, contadores o empleados del investigado: si quien declara como testigo pasa a ser sospechoso, la entrevista debe detenerse, hay que advertirle el cambio y darle la oportunidad de ejercer sus derechos (Principios Méndez, 2021, párr. 127). Una "versión testimonial" que en realidad buscaba que el futuro procesado se incriminara vulnera el derecho a no declarar contra sí mismo (art. 77.7, literales b y c, de la Constitución), y su exclusión debe pedirse en la audiencia preparatoria (capítulo 10, sección 10.2.3). Recordemos, además, que nadie puede ser llamado a declarar en juicio penal contra su cónyuge, su pareja o sus parientes hasta el cuarto grado de consanguinidad o segundo de afinidad (art. 77.8).
+
 #### 8.4.4. La entrevista con el cliente: verificar antes de creer
 
 La defensa en un caso de lavado comienza mucho antes de la primera diligencia, en la primera conversación con el cliente. Y en esa conversación hay una regla que la experiencia enseña pronto: la versión del cliente debe verificarse antes de construir sobre ella una estrategia.
@@ -3087,13 +3095,15 @@ La investigación previa no es la antesala del proceso: para la defensa, es el p
 
 Pan American Development Foundation [PADF]. (s. f.). *Manual estratégico de investigación financiera y patrimonial*. Proyecto de creación de capacidades del sector judicial ecuatoriano para combatir la delincuencia transnacional y el narcotráfico, con apoyo de la Oficina Internacional de Asistencia Antinarcóticos y Cumplimiento de la Ley (INL) y aportes de la Unidad contra el Lavado de Activos de la Fiscalía General del Estado [el documento no indica la fecha de emisión].
 
+Principios sobre Entrevistas Efectivas para Investigación y Recopilación de Información [Principios Méndez]. (2021). Iniciativa de Principios sobre Entrevistas Efectivas para Investigación y Recopilación de Información.
+
 Villacreses, J. y Herrera, W. (2023). El lavado de activos en la legislación penal ecuatoriana: Estudio de caso. *Revista Lex*, *6*(21), 212-221. https://revistalex.org
 
 **Normativa**
 
 Asamblea Nacional del Ecuador. (2024, 29 de julio). *Ley Orgánica de Prevención, Detección y Combate del Delito de Lavado de Activos y de la Financiación de Otros Delitos*. Registro Oficial Cuarto Suplemento 610 de 29 de julio de 2024 [vigente desde el 29 de julio de 2025; texto consultado con reformas hasta el 11 de febrero de 2026].
 
-Asamblea Constituyente. (2008). *Constitución de la República del Ecuador*. Registro Oficial 449 de 20 de octubre de 2008 [arts. 76 y 77].
+Asamblea Constituyente. (2008). *Constitución de la República del Ecuador*. Registro Oficial 449 de 20 de octubre de 2008 [arts. 76, 77.7 y 77.8].
 
 Asamblea Nacional del Ecuador. (2014). *Código Orgánico Integral Penal*. Registro Oficial Suplemento 180 de 10 de febrero de 2014 [versión con última actualización de 7 de octubre de 2026; arts. 430.1, 491, 508, 549, 580, 581.1, 584, 585, 586 y 587].
 
@@ -3507,7 +3517,10 @@ El art. 604, num. 4, lit. c, ordena al juez excluir "la práctica de medios de p
 | Información bancaria de terceros (cónyuge, hijos, empresas) obtenida sin una orden que los alcance | Arts. 66.19 y 66.20 y 76.4 de la Constitución; art. 454.6 del COIP (capítulo 4, sección 4.6.4) |
 | Información financiera obtenida fuera de una investigación formal | Las mismas normas |
 | Pruebas derivadas de la información ilícita | La exclusión alcanza a lo que se obtuvo a partir de ella |
+| Información obtenida por un agente que ocultó su identidad, en persona o en redes sociales, sin la autorización fundamentada del fiscal o, si grabó conversaciones, sin autorización judicial previa | Arts. 483, 483.1 y 484 del COIP; art. 76.4 de la Constitución |
 | El reporte de la UAFE o el informe de la Contraloría ofrecidos como prueba documental, sin el testimonio de su autor | Art. 454.6, último inciso, del COIP (capítulo 4, sección 4.6.1) |
+
+La penúltima fila tiene una razón práctica. El *Manual estratégico de investigación financiera y patrimonial*, con el que se capacita a investigadores ecuatorianos, presenta como ejemplo de buena práctica el de un investigador que creó una cuenta en una red social y, haciéndose pasar por adolescente, conversó a diario con la hija adolescente del investigado hasta ubicar el domicilio de la familia (PADF, s. f., p. 45). El caso no ocurrió en el Ecuador, pero muestra una técnica que se enseña. Entre nosotros, actuar con una identidad supuesta en plataformas digitales es una operación encubierta: requiere la autorización fundamentada del fiscal, sujeta al principio de necesidad, con límites de tiempo y controles; y la grabación de conversaciones con los investigados exige autorización judicial previa (arts. 483.1 y 484 del COIP). Si, además, se usó a una niña, niño o adolescente que no es investigado, la diligencia compromete su interés superior (art. 44 de la Constitución). La defensa debe preguntar siempre cómo se obtuvo cada dato que proviene de redes sociales.
 
 La última fila merece una precisión. La defensa no necesita pedir que se excluya el reporte o el informe como documento; lo que debe pedir es que el juez deje constancia de que **no puede ingresar como prueba por sí mismo**, y de que solo podrá valorarse lo que su autor declare en el juicio, sometido a contradicción.
 
@@ -3610,7 +3623,7 @@ Los juicios por lavado rara vez tienen un solo procesado. La Fiscalía suele acu
 
 **El segundo riesgo es la contradicción entre defensas.** Las teorías del caso de los coprocesados pueden ser incompatibles. Si el procesado principal sostiene que el dinero era lícito y el testaferro sostiene que no sabía nada porque el principal lo engañó, una defensa debilita a la otra. El abogado debe conocer, antes del juicio, las teorías de las demás defensas, y decidir si coordina con ellas o si toma distancia. Esa decisión debe tomarse pensando solo en el interés del propio cliente, porque el defensor no representa a los demás procesados.
 
-**El tercer riesgo es el coprocesado que coopera.** La cooperación eficaz permite a un procesado obtener beneficios a cambio de información que contribuya a esclarecer los hechos o a identificar a los responsables[^c10_coop10]. Su testimonio puede ser devastador, pero también es el más vulnerable. En el contraexamen, la defensa debe poner en evidencia el interés del cooperador: qué beneficio obtuvo, cuándo cambió su versión y qué parte de lo que dice está corroborada por otra prueba. La información del cooperador debe ser precisa, verídica y comprobable, de modo que su sola palabra, sin corroboración, no debería bastar para condenar.
+**El tercer riesgo es el coprocesado que coopera.** La cooperación eficaz permite a un procesado obtener beneficios a cambio de información que contribuya a esclarecer los hechos o a identificar a los responsables[^c10_coop10]. Su testimonio puede ser devastador, pero también es el más vulnerable. En el contraexamen, la defensa debe poner en evidencia el interés del cooperador: qué beneficio obtuvo, cuándo cambió su versión y qué parte de lo que dice está corroborada por otra prueba. El propio manual estratégico de investigación financiera describe cómo se buscan esos cooperadores: recomienda detener a los miembros de menor jerarquía, que "por temor a perder sus bienes" pueden ser llevados a aportar información, y evaluar si atienden más a su propio interés y al de sus familiares que al del grupo (PADF, s. f., p. 29). Es la descripción, hecha por el material de formación fiscal, del interés que la defensa debe exponer en el contraexamen. La información del cooperador debe ser precisa, verídica y comprobable, de modo que su sola palabra, sin corroboración, no debería bastar para condenar.
 
 **El cuarto aspecto es el testimonio de los coprocesados.** Cada procesado decide si rinde testimonio, y ese testimonio es un medio de defensa[^c10_art507b]. Si un coprocesado declara y menciona al cliente, la defensa tiene derecho a contraexaminarlo. Conviene preparar ese contraexamen con el mismo cuidado que el de un testigo de la Fiscalía.
 
@@ -3698,7 +3711,7 @@ Principios sobre Entrevistas Efectivas para Investigación y Recopilación de In
 
 Asamblea Constituyente. (2008). *Constitución de la República del Ecuador*. Registro Oficial 449 de 20 de octubre de 2008 [arts. 66.19, 66.20, 76.4 y 76.7].
 
-Asamblea Nacional del Ecuador. (2014). *Código Orgánico Integral Penal*. Registro Oficial Suplemento 180 de 10 de febrero de 2014 [versión con última actualización de 7 de octubre de 2026; arts. 5.3, 317, 454, 455, 499, 502, 507, 601, 603, 604, 614, 615, 616, 617, 618, 619, 621 y 622].
+Asamblea Nacional del Ecuador. (2014). *Código Orgánico Integral Penal*. Registro Oficial Suplemento 180 de 10 de febrero de 2014 [versión con última actualización de 7 de octubre de 2026; arts. 5.3, 317, 454, 455, 483, 483.1, 484, 499, 502, 507, 601, 603, 604, 614, 615, 616, 617, 618, 619, 621 y 622].
 
 [^c10_art601]: COIP, art. 601.
 

@@ -71,6 +71,14 @@ Y una regla que no tiene excepciones: **el cliente no rinde versión sin haber p
 
 Recordemos también lo que expliqué en el capítulo 4: el silencio no es un indicio de culpabilidad, pero una explicación que se ofrece y luego no se prueba puede debilitar la defensa. Si la explicación no está documentada, a veces es mejor no darla todavía.
 
+Si el cliente decide rendir la versión, la defensa debe cuidar también la forma en que se recibe. Los Principios sobre Entrevistas Efectivas para Investigación y Recopilación de Información, conocidos como Principios Méndez (2021), recogen el estándar internacional de la entrevista no coercitiva. De ellos salen cuatro reglas que el abogado puede exigir durante la diligencia o, si no se cumplieron, usar después:
+- **No hay conversaciones informales.** Fuera de la entrevista oficial, el investigador solo puede preguntar los datos personales necesarios para el trámite (párr. 66). Lo que un agente diga haber escuchado del cliente "en confianza", en el traslado o en el pasillo, no tiene cabida en el proceso.
+- **La grabación.** La entrevista debe registrarse, de preferencia en video; si el equipo estaba disponible y no se usó, deben constar las razones (párrs. 98-100).
+- **El momento de mostrar la prueba.** Si el investigador exhibe los documentos demasiado pronto, lo que el entrevistado diga después puede reflejar lo que aprendió en la entrevista y no lo que recuerda (párr. 97). Una versión construida a partir de lo que el agente fue mostrando vale poco como prueba de cargo.
+- **El acta.** El entrevistado y su abogado deben revisar el registro escrito, firmarlo y recibir una copia; las correcciones y la negativa a firmar deben constar (párr. 129).
+
+A ello se suma una regla especialmente útil en el lavado, donde la Fiscalía suele citar a familiares, contadores o empleados del investigado: si quien declara como testigo pasa a ser sospechoso, la entrevista debe detenerse, hay que advertirle el cambio y darle la oportunidad de ejercer sus derechos (Principios Méndez, 2021, párr. 127). Una "versión testimonial" que en realidad buscaba que el futuro procesado se incriminara vulnera el derecho a no declarar contra sí mismo (art. 77.7, literales b y c, de la Constitución), y su exclusión debe pedirse en la audiencia preparatoria (capítulo 10, sección 10.2.3). Recordemos, además, que nadie puede ser llamado a declarar en juicio penal contra su cónyuge, su pareja o sus parientes hasta el cuarto grado de consanguinidad o segundo de afinidad (art. 77.8).
+
 ### 8.4.4. La entrevista con el cliente: verificar antes de creer
 
 La defensa en un caso de lavado comienza mucho antes de la primera diligencia, en la primera conversación con el cliente. Y en esa conversación hay una regla que la experiencia enseña pronto: la versión del cliente debe verificarse antes de construir sobre ella una estrategia.
@@ -240,13 +248,15 @@ La investigación previa no es la antesala del proceso: para la defensa, es el p
 
 Pan American Development Foundation [PADF]. (s. f.). *Manual estratégico de investigación financiera y patrimonial*. Proyecto de creación de capacidades del sector judicial ecuatoriano para combatir la delincuencia transnacional y el narcotráfico, con apoyo de la Oficina Internacional de Asistencia Antinarcóticos y Cumplimiento de la Ley (INL) y aportes de la Unidad contra el Lavado de Activos de la Fiscalía General del Estado [el documento no indica la fecha de emisión].
 
+Principios sobre Entrevistas Efectivas para Investigación y Recopilación de Información [Principios Méndez]. (2021). Iniciativa de Principios sobre Entrevistas Efectivas para Investigación y Recopilación de Información.
+
 Villacreses, J. y Herrera, W. (2023). El lavado de activos en la legislación penal ecuatoriana: Estudio de caso. *Revista Lex*, *6*(21), 212-221. https://revistalex.org
 
 **Normativa**
 
 Asamblea Nacional del Ecuador. (2024, 29 de julio). *Ley Orgánica de Prevención, Detección y Combate del Delito de Lavado de Activos y de la Financiación de Otros Delitos*. Registro Oficial Cuarto Suplemento 610 de 29 de julio de 2024 [vigente desde el 29 de julio de 2025; texto consultado con reformas hasta el 11 de febrero de 2026].
 
-Asamblea Constituyente. (2008). *Constitución de la República del Ecuador*. Registro Oficial 449 de 20 de octubre de 2008 [arts. 76 y 77].
+Asamblea Constituyente. (2008). *Constitución de la República del Ecuador*. Registro Oficial 449 de 20 de octubre de 2008 [arts. 76, 77.7 y 77.8].
 
 Asamblea Nacional del Ecuador. (2014). *Código Orgánico Integral Penal*. Registro Oficial Suplemento 180 de 10 de febrero de 2014 [versión con última actualización de 7 de octubre de 2026; arts. 430.1, 491, 508, 549, 580, 581.1, 584, 585, 586 y 587].
 
