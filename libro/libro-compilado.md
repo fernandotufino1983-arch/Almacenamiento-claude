@@ -267,6 +267,7 @@
 <<IDX2>> 9.4. Los métodos que usa la Fiscalía|108
 <<IDX3>> 9.4.1. La auditoría forense|108
 <<IDX3>> 9.4.2. Los cinco métodos de análisis financiero|108
+<<IDX3>> 9.4.3. El estándar del manual estratégico de investigación financiera|108
 <<IDX2>> 9.5. Cuándo encargar la pericia de parte|109
 <<IDX3>> 9.5.1. En la fase administrativa o en la investigación previa|109
 <<IDX3>> 9.5.2. En la instrucción y en la etapa de juicio|109
@@ -1814,6 +1815,8 @@ Esta exigencia tiene respaldo en la jurisprudencia comparada. La Sala de Casaci�
 
 Como podrá apreciar el lector, la Corte colombiana convierte la explicitación de la regla en una **garantía del derecho de defensa**: una regla que no se expresa no se puede contradecir. En el Ecuador, ese mismo razonamiento se apoya en el art. 76.7, literales a y l, de la Constitución[^c4_sp1569].
 
+Lo dicho tiene un respaldo que la Fiscalía difícilmente puede discutir: el material con el que se capacita a sus propios investigadores. El *Manual estratégico de investigación financiera y patrimonial*, elaborado por la Pan American Development Foundation con aportes de la Unidad contra el Lavado de Activos de la Fiscalía, enseña que la naturaleza probatoria del indicio no está en la cosa misma, sino en su relación con la historia del proceso y con una regla de la experiencia; y que, si el hecho no muestra otro hecho, no hay indicio (PADF, s. f., pp. 52-54). Es decir, el propio manual de formación fiscal exige identificar la regla. Cuando el fiscal o el perito no la expresan, la defensa puede preguntarlo en esos mismos términos: ¿cuál es la regla de la experiencia que convierte este hecho en indicio de un origen ilícito?
+
 #### 4.8.3. Atacar la conclusión: la hipótesis alternativa
 
 Una inferencia es válida solo si su conclusión es **la única razonable**. La defensa debe proponer una **hipótesis alternativa** plausible y sostenerla con contraindicios. Basta con que esa hipótesis sea razonable y no esté descartada por la prueba: no es necesario probarla con certeza.
@@ -1834,6 +1837,8 @@ Una inferencia es válida solo si su conclusión es **la única razonable**. La 
 | **Inversión de la carga de la prueba** | Se exige al procesado probar su inocencia | "No demostró de dónde salió el dinero" |
 | **Acumulación de imputaciones** | Se toma la existencia de otros procesos como prueba de los hechos que esos procesos investigan | "Tiene dos instrucciones fiscales abiertas por peculado, luego el dinero es ilícito" |
 | **Tipología como prueba** | Se toma la coincidencia con una tipología del GAFILAT como prueba del origen ilícito | "Transportó efectivo por la frontera, y eso es una tipología de lavado" |
+
+Sobre la última falacia, la defensa cuenta con una concesión expresa. El manual estratégico citado en la sección 4.8.2 advierte que las tipologías **no son una investigación judicial**: sirven para comprender el modus operandi, no para penalizar un caso concreto, y tampoco son un estudio del fenómeno ni un análisis de riesgos (PADF, s. f., pp. 60-61). Una tipología describe cómo suele lavarse el dinero; no prueba que este dinero se haya lavado.
 
 #### 4.8.6. Lo que la Corte Nacional ha aceptado como indicio
 
@@ -1903,6 +1908,8 @@ La acusación acredita, a lo sumo, un patrimonio parcialmente no justificado y u
 ### Referencias
 
 Fabián Caparrós, E. A. (2018). Internacionalización del lavado de activos e internacionalización de la respuesta. En I. Blanco Cordero, E. A. Fabián Caparrós, V. Prado Saldarriaga, G. Santander Abril y J. Zaragoza Aguado, *Combate al lavado de activos desde el sistema judicial* (5.ª ed., pp. 11-94). Organización de los Estados Americanos, Departamento contra la Delincuencia Organizada Transnacional.
+
+Pan American Development Foundation [PADF]. (s. f.). *Manual estratégico de investigación financiera y patrimonial*. Proyecto de creación de capacidades del sector judicial ecuatoriano para combatir la delincuencia transnacional y el narcotráfico, con apoyo de la Oficina Internacional de Asistencia Antinarcóticos y Cumplimiento de la Ley (INL) y aportes de la Unidad contra el Lavado de Activos de la Fiscalía General del Estado [el documento no indica la fecha de emisión].
 
 Zambrano Pasquel, A. (2020). *Lavado de activos* (2.ª ed.). Corporación de Estudios y Publicaciones [citado a través de Apolo-Salazar, 2021].
 
@@ -2950,6 +2957,10 @@ En los casos de lavado, las diligencias de descargo más útiles son las que doc
 5. **Asistencia penal internacional** cuando los fondos vienen del exterior, para acreditar su origen.
 6. **La pericia contable y patrimonial de parte** (capítulo 9).
 
+A estas diligencias conviene sumar dos pedidos que suelen olvidarse, y que se apoyan en el material con que se capacita a los investigadores de la propia Fiscalía:
+- **El programa de trabajo del analista financiero.** El *Manual estratégico de investigación financiera y patrimonial* indica que el analista elabora un Programa Metodológico de Investigación Financiera (PMIF), que sirve como registro histórico de cómo orientó su trabajo y permite establecer si agotó o no cada tarea (PADF, s. f., pp. 61-62). Si existe, la defensa debe pedir acceso a él, porque muestra las líneas abandonadas y las fuentes que no se consultaron. Si no existe, el informe final carece del soporte que el propio manual considera necesario para verificarlo.
+- **La información bancaria completa.** El mismo manual recomienda requerir el expediente bancario íntegro: formularios de apertura, firmas autorizadas, cheques por ambos lados, cuentas canceladas o inactivas, y movimientos antes, durante y después de los hechos; y recomienda pedir el significado de las siglas que cada banco usa en sus estados de cuenta (pp. 89-90). La defensa puede pedir lo mismo. La información parcial produce conclusiones parciales, y los movimientos posteriores al periodo suelen mostrar el pago de un préstamo o la devolución de un dinero ajeno.
+
 #### 8.5.3. La pericia de parte
 
 Lo desarrollo en el capítulo 9, pero lo anticipo aquí porque en la investigación previa es donde tiene más valor: **la pericia de parte debe encargarse desde el inicio**. En esta fase todavía puede influir en la decisión de la Fiscalía de formular o no cargos, y en la cuantía que imputará. Después, solo sirve para contradecir.
@@ -3074,6 +3085,8 @@ La investigación previa no es la antesala del proceso: para la defensa, es el p
 
 ### Referencias
 
+Pan American Development Foundation [PADF]. (s. f.). *Manual estratégico de investigación financiera y patrimonial*. Proyecto de creación de capacidades del sector judicial ecuatoriano para combatir la delincuencia transnacional y el narcotráfico, con apoyo de la Oficina Internacional de Asistencia Antinarcóticos y Cumplimiento de la Ley (INL) y aportes de la Unidad contra el Lavado de Activos de la Fiscalía General del Estado [el documento no indica la fecha de emisión].
+
 Villacreses, J. y Herrera, W. (2023). El lavado de activos en la legislación penal ecuatoriana: Estudio de caso. *Revista Lex*, *6*(21), 212-221. https://revistalex.org
 
 **Normativa**
@@ -3191,6 +3204,26 @@ El manual de la Fiscalía, siguiendo a Arroyo Chacón (2012), describe cinco mé
 El método del valor neto merece una atención especial, porque es el más completo y el que la Fiscalía suele preferir en los casos grandes. Su manual incluye una tabla de preguntas por cada elemento contable: el origen de los ingresos, incluso los que provienen de "fuentes extra a la actividad económica"; la forma de adquisición de los activos, incluidas las "herencias, donaciones, compraventa, subastas, prescripción"; el valor de adquisición, "no valor del mercado"; y, en los pasivos, las deudas, sus montos, sus garantías y los prestamistas, sean "instituciones financieras o terceros" (Fiscalía General del Estado, 2021, pp. 80-81).
 
 Es decir, la propia Fiscalía exige a su perito que pregunte por las herencias, las donaciones, los préstamos de terceros y el valor de adquisición. Cuando el informe fiscal no lo hizo, la defensa puede demostrar que el perito no siguió la metodología de su propia institución.
+
+#### 9.4.3. El estándar del manual estratégico de investigación financiera
+
+Hay un segundo manual que el defensor debe tener a mano. El *Manual estratégico de investigación financiera y patrimonial* fue elaborado por la Pan American Development Foundation, con apoyo del Gobierno de los Estados Unidos y aportes de la Unidad contra el Lavado de Activos de la Fiscalía, para capacitar a fiscales, agentes y analistas ecuatorianos. Es una herramienta de persecución, pero contiene concesiones que la defensa puede invocar con autoridad, porque provienen del material con el que se forma quien acusa.
+
+**Primera: no toda riqueza es ilícita.** El manual critica a las fiscalías que, ante una persona con mucho patrimonio, dan por hecho que todo es ilícito; reconoce la "combinación de capitales", es decir, la mezcla de dinero lícito con dinero ilícito, y exige identificar primero las fuentes lícitas: sueldos verificados en el IESS, herencias, donaciones, premios y seguros (PADF, s. f., pp. 32-33). Lo desarrollo en la sección 9.8.4.
+
+**Segunda: no todo el dinero de una organización se lava.** El manual admite que una parte se destina a pagar proveedores, logística y gastos corrientes (p. 18). El dato es útil contra la acusación que convierte cada gasto en un acto de lavado (capítulo 5).
+
+**Tercera: el dictamen no tipifica.** Según el manual, en un dictamen financiero "no se tipifican los delitos, ni deben tipificarse": el perito describe qué ocurrió, cómo, dónde, quién intervino y por qué monto (p. 78). El perito que concluye "lavado", "origen ilícito" o "testaferro" contradice el estándar que se le enseñó.
+
+**Cuarta: las limitaciones condicionan la conclusión.** El manual exige una sección de limitaciones y distingue tres conclusiones posibles: una opinión clara, si no hubo limitaciones; una opinión limitada a los puntos con evidencia suficiente, si las hubo; y la abstención, si impidieron opinar (pp. 80-81). Un perito que no obtuvo la información de una cuenta, del exterior o del SRI y, aun así, concluye de forma categórica, no cumplió la regla.
+
+**Quinta: el alcance debe estar delimitado.** El dictamen debe fijar el periodo examinado y la información analizada (pp. 79-80). El manual sugiere dejar constancia de que el periodo "se amplió cuando se consideró necesario". La defensa debe preguntar cuándo, por qué y con qué efecto se amplió, porque un periodo elástico permite elegir los años que convienen a la acusación.
+
+**Sexta: la cifra es aproximada.** Al describir los métodos indirectos, el manual admite que es difícil determinar una cifra precisa del efectivo disponible o del gasto, y que no se justifican todos los gastos, sino "los más representativos" (p. 73). La pregunta obligada es quién eligió esos gastos y con qué criterio. El manual reconoce, además, que la prueba de una riqueza superior a los medios legítimos "con frecuencia puede influir sobre el juzgador del hecho" (p. 73). Es una advertencia sobre el efecto persuasivo de la cifra, no sobre su valor probatorio, y conviene recordárselo al tribunal.
+
+**Séptima: la inteligencia financiera no es prueba.** El glosario del manual explica que la inteligencia financiera se usa para obtener información y que esta "posteriormente se solicita de forma oficial" (p. 96). Lo que dice un informe de la UAFE debe llegar al juicio por la vía judicial y ser sustentado (capítulo 4, sección 4.6.2).
+
+En este orden de ideas, cuando el perito fiscal no cumplió estos estándares, la defensa no necesita invocar doctrina extranjera: le basta el manual con el que se capacitó a la propia institución.
 
 ### 9.5. Cuándo encargar la pericia de parte
 
@@ -3333,6 +3366,10 @@ En el capítulo 4 (sección 4.7.2) propuse una lista de preguntas para el contra
 - "¿Valoró los inmuebles al precio que se pagó por ellos o a su precio actual?"
 - "¿Su informe tiene una sección de limitaciones? ¿Qué información no pudo obtener?"
 - "¿En qué parte de su informe constan los documentos que respaldan esta conclusión?" (contenido mínimo del informe, Resolución 216-2024, art. 39.4).
+- "En su conclusión usted califica la operación como lavado de activos. ¿Le corresponde a un perito financiero tipificar delitos?"
+- "Usted no obtuvo los estados de cuenta de esa cuenta, ¿verdad? ¿Por qué su conclusión no es una opinión limitada?"
+- "Usted no justificó todos los gastos, sino los que consideró representativos. ¿Quién eligió esos gastos?"
+- "¿Elaboró un programa metodológico de su investigación? ¿Consta en el expediente?"
 - "¿Su informe identifica alguna actividad delictiva concreta de la que provengan los fondos, o solo una diferencia entre ingresos y patrimonio?"
 
 La última pregunta, como vimos en el capítulo 4, es la más importante de todas.
@@ -3394,6 +3431,8 @@ Castello Rojas, J. R., y Segovia Carrillo, J. E. (2015). *Manual de prevención 
 Fiscalía General del Estado. (2021). *Manual de lavado de activos: Un acercamiento al delito y parámetros metodológicos de investigación*. Dirección de Estudios Penales [el documento no indica la fecha de emisión].
 
 Márquez Arcila, R. H. (2018). *Auditoría forense*. Instituto Mexicano de Contadores Públicos [citado a través de Fiscalía General del Estado, 2021].
+
+Pan American Development Foundation [PADF]. (s. f.). *Manual estratégico de investigación financiera y patrimonial*. Proyecto de creación de capacidades del sector judicial ecuatoriano para combatir la delincuencia transnacional y el narcotráfico, con apoyo de la Oficina Internacional de Asistencia Antinarcóticos y Cumplimiento de la Ley (INL) y aportes de la Unidad contra el Lavado de Activos de la Fiscalía General del Estado [el documento no indica la fecha de emisión].
 
 **Normativa**
 
@@ -3544,6 +3583,8 @@ En un juicio de lavado, la Fiscalía suele presentar cuatro clases de testigos t
 
 Sobre el analista de la UAFE, recordemos que su identidad es reservada y que su testimonio puede rendirse por videoconferencia con distorsión de imagen y voz, con las preguntas canalizadas por el juez (capítulo 4, sección 4.6.2). La defensa debe insistir en que esa reserva protege la identidad del analista, no su método: las preguntas sobre las fuentes, las bases de datos y los criterios usados deben permitirse. Si el tribunal las restringe, conviene objetar y dejar constancia expresa, porque esa constancia será la base del recurso.
 
+Sobre el agente investigador hay un punto adicional. El manual estratégico con el que se forma a los investigadores financieros recomienda que las entrevistas las haga personal "que sepa leer el lenguaje corporal del entrevistado" (PADF, s. f., p. 66). Esa idea no tiene respaldo científico. Los Principios Méndez advierten que a menudo se afirma, erróneamente, que es posible detectar la mentira por el comportamiento no verbal, y concluyen que las respuestas emocionales, el lenguaje corporal y las respuestas fisiológicas "son indicadores poco fiables" (Principios Méndez, 2021, párr. 28). Si el agente funda su valoración de una versión en el nerviosismo, la mirada o los gestos del procesado o de un testigo, la defensa debe lograr que lo reconozca y señalar que esa valoración no es conocimiento técnico, sino una impresión personal.
+
 Y una regla general para todos: **en el contraexamen no se pregunta lo que no se sabe**. El contraexamen sirve para que el testigo reconozca los límites de su trabajo, no para descubrir información nueva. Cada pregunta debe tener una sola respuesta posible, y esa respuesta debe estar respaldada por un documento que la defensa tenga a la mano.
 
 #### 10.5.4. Los testigos y documentos de la defensa
@@ -3648,6 +3689,10 @@ La defensa no necesitó discutir cada depósito. Le bastó con mostrar que la Fi
 - [ ] ¿Mi alegato de clausura responde a la pregunta anunciada en la apertura?
 
 ### Referencias
+
+Pan American Development Foundation [PADF]. (s. f.). *Manual estratégico de investigación financiera y patrimonial*. Proyecto de creación de capacidades del sector judicial ecuatoriano para combatir la delincuencia transnacional y el narcotráfico, con apoyo de la Oficina Internacional de Asistencia Antinarcóticos y Cumplimiento de la Ley (INL) y aportes de la Unidad contra el Lavado de Activos de la Fiscalía General del Estado [el documento no indica la fecha de emisión].
+
+Principios sobre Entrevistas Efectivas para Investigación y Recopilación de Información [Principios Méndez]. (2021). Iniciativa de Principios sobre Entrevistas Efectivas para Investigación y Recopilación de Información.
 
 **Normativa**
 

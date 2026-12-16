@@ -64,3 +64,9 @@ Lista de los datos que no pudieron confirmarse con las fuentes disponibles (COIP
 ## Otros pendientes
 
 1. **Anexo B:** tipologías regionales del GAFILAT y casos de la UAFE (se retiró la nota; si sube los informes, se incorporan con su página).
+
+## Manual estratégico de investigación financiera y patrimonial (PADF)
+
+1. Año de publicación (el documento no lo indica; menciona la pandemia de COVID-19, por lo que es posterior a 2020). Se cita como "s. f.".
+2. Las páginas citadas corresponden a la numeración impresa del PDF entregado por el autor.
+3. Índice del libro compilado: las páginas no se recalcularon tras agregar las secciones nuevas (4.8.2, 4.8.5, 8.5.2, 9.4.3, 9.10.2 y 10.5.3).

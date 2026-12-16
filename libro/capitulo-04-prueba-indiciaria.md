@@ -284,6 +284,8 @@ Esta exigencia tiene respaldo en la jurisprudencia comparada. La Sala de Casaci�
 
 Como podrá apreciar el lector, la Corte colombiana convierte la explicitación de la regla en una **garantía del derecho de defensa**: una regla que no se expresa no se puede contradecir. En el Ecuador, ese mismo razonamiento se apoya en el art. 76.7, literales a y l, de la Constitución[^sp1569].
 
+Lo dicho tiene un respaldo que la Fiscalía difícilmente puede discutir: el material con el que se capacita a sus propios investigadores. El *Manual estratégico de investigación financiera y patrimonial*, elaborado por la Pan American Development Foundation con aportes de la Unidad contra el Lavado de Activos de la Fiscalía, enseña que la naturaleza probatoria del indicio no está en la cosa misma, sino en su relación con la historia del proceso y con una regla de la experiencia; y que, si el hecho no muestra otro hecho, no hay indicio (PADF, s. f., pp. 52-54). Es decir, el propio manual de formación fiscal exige identificar la regla. Cuando el fiscal o el perito no la expresan, la defensa puede preguntarlo en esos mismos términos: ¿cuál es la regla de la experiencia que convierte este hecho en indicio de un origen ilícito?
+
 ### 4.8.3. Atacar la conclusión: la hipótesis alternativa
 
 Una inferencia es válida solo si su conclusión es **la única razonable**. La defensa debe proponer una **hipótesis alternativa** plausible y sostenerla con contraindicios. Basta con que esa hipótesis sea razonable y no esté descartada por la prueba: no es necesario probarla con certeza.
@@ -304,6 +306,8 @@ Una inferencia es válida solo si su conclusión es **la única razonable**. La 
 | **Inversión de la carga de la prueba** | Se exige al procesado probar su inocencia | "No demostró de dónde salió el dinero" |
 | **Acumulación de imputaciones** | Se toma la existencia de otros procesos como prueba de los hechos que esos procesos investigan | "Tiene dos instrucciones fiscales abiertas por peculado, luego el dinero es ilícito" |
 | **Tipología como prueba** | Se toma la coincidencia con una tipología del GAFILAT como prueba del origen ilícito | "Transportó efectivo por la frontera, y eso es una tipología de lavado" |
+
+Sobre la última falacia, la defensa cuenta con una concesión expresa. El manual estratégico citado en la sección 4.8.2 advierte que las tipologías **no son una investigación judicial**: sirven para comprender el modus operandi, no para penalizar un caso concreto, y tampoco son un estudio del fenómeno ni un análisis de riesgos (PADF, s. f., pp. 60-61). Una tipología describe cómo suele lavarse el dinero; no prueba que este dinero se haya lavado.
 
 ### 4.8.6. Lo que la Corte Nacional ha aceptado como indicio
 
@@ -373,6 +377,8 @@ La acusación acredita, a lo sumo, un patrimonio parcialmente no justificado y u
 ## Referencias
 
 Fabián Caparrós, E. A. (2018). Internacionalización del lavado de activos e internacionalización de la respuesta. En I. Blanco Cordero, E. A. Fabián Caparrós, V. Prado Saldarriaga, G. Santander Abril y J. Zaragoza Aguado, *Combate al lavado de activos desde el sistema judicial* (5.ª ed., pp. 11-94). Organización de los Estados Americanos, Departamento contra la Delincuencia Organizada Transnacional.
+
+Pan American Development Foundation [PADF]. (s. f.). *Manual estratégico de investigación financiera y patrimonial*. Proyecto de creación de capacidades del sector judicial ecuatoriano para combatir la delincuencia transnacional y el narcotráfico, con apoyo de la Oficina Internacional de Asistencia Antinarcóticos y Cumplimiento de la Ley (INL) y aportes de la Unidad contra el Lavado de Activos de la Fiscalía General del Estado [el documento no indica la fecha de emisión].
 
 Zambrano Pasquel, A. (2020). *Lavado de activos* (2.ª ed.). Corporación de Estudios y Publicaciones [citado a través de Apolo-Salazar, 2021].
 

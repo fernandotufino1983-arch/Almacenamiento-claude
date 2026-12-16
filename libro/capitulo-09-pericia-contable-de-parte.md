@@ -71,6 +71,26 @@ El método del valor neto merece una atención especial, porque es el más compl
 
 Es decir, la propia Fiscalía exige a su perito que pregunte por las herencias, las donaciones, los préstamos de terceros y el valor de adquisición. Cuando el informe fiscal no lo hizo, la defensa puede demostrar que el perito no siguió la metodología de su propia institución.
 
+### 9.4.3. El estándar del manual estratégico de investigación financiera
+
+Hay un segundo manual que el defensor debe tener a mano. El *Manual estratégico de investigación financiera y patrimonial* fue elaborado por la Pan American Development Foundation, con apoyo del Gobierno de los Estados Unidos y aportes de la Unidad contra el Lavado de Activos de la Fiscalía, para capacitar a fiscales, agentes y analistas ecuatorianos. Es una herramienta de persecución, pero contiene concesiones que la defensa puede invocar con autoridad, porque provienen del material con el que se forma quien acusa.
+
+**Primera: no toda riqueza es ilícita.** El manual critica a las fiscalías que, ante una persona con mucho patrimonio, dan por hecho que todo es ilícito; reconoce la "combinación de capitales", es decir, la mezcla de dinero lícito con dinero ilícito, y exige identificar primero las fuentes lícitas: sueldos verificados en el IESS, herencias, donaciones, premios y seguros (PADF, s. f., pp. 32-33). Lo desarrollo en la sección 9.8.4.
+
+**Segunda: no todo el dinero de una organización se lava.** El manual admite que una parte se destina a pagar proveedores, logística y gastos corrientes (p. 18). El dato es útil contra la acusación que convierte cada gasto en un acto de lavado (capítulo 5).
+
+**Tercera: el dictamen no tipifica.** Según el manual, en un dictamen financiero "no se tipifican los delitos, ni deben tipificarse": el perito describe qué ocurrió, cómo, dónde, quién intervino y por qué monto (p. 78). El perito que concluye "lavado", "origen ilícito" o "testaferro" contradice el estándar que se le enseñó.
+
+**Cuarta: las limitaciones condicionan la conclusión.** El manual exige una sección de limitaciones y distingue tres conclusiones posibles: una opinión clara, si no hubo limitaciones; una opinión limitada a los puntos con evidencia suficiente, si las hubo; y la abstención, si impidieron opinar (pp. 80-81). Un perito que no obtuvo la información de una cuenta, del exterior o del SRI y, aun así, concluye de forma categórica, no cumplió la regla.
+
+**Quinta: el alcance debe estar delimitado.** El dictamen debe fijar el periodo examinado y la información analizada (pp. 79-80). El manual sugiere dejar constancia de que el periodo "se amplió cuando se consideró necesario". La defensa debe preguntar cuándo, por qué y con qué efecto se amplió, porque un periodo elástico permite elegir los años que convienen a la acusación.
+
+**Sexta: la cifra es aproximada.** Al describir los métodos indirectos, el manual admite que es difícil determinar una cifra precisa del efectivo disponible o del gasto, y que no se justifican todos los gastos, sino "los más representativos" (p. 73). La pregunta obligada es quién eligió esos gastos y con qué criterio. El manual reconoce, además, que la prueba de una riqueza superior a los medios legítimos "con frecuencia puede influir sobre el juzgador del hecho" (p. 73). Es una advertencia sobre el efecto persuasivo de la cifra, no sobre su valor probatorio, y conviene recordárselo al tribunal.
+
+**Séptima: la inteligencia financiera no es prueba.** El glosario del manual explica que la inteligencia financiera se usa para obtener información y que esta "posteriormente se solicita de forma oficial" (p. 96). Lo que dice un informe de la UAFE debe llegar al juicio por la vía judicial y ser sustentado (capítulo 4, sección 4.6.2).
+
+En este orden de ideas, cuando el perito fiscal no cumplió estos estándares, la defensa no necesita invocar doctrina extranjera: le basta el manual con el que se capacitó a la propia institución.
+
 ## 9.5. Cuándo encargar la pericia de parte
 
 ### 9.5.1. En la fase administrativa o en la investigación previa
@@ -212,6 +232,10 @@ En el capítulo 4 (sección 4.7.2) propuse una lista de preguntas para el contra
 - "¿Valoró los inmuebles al precio que se pagó por ellos o a su precio actual?"
 - "¿Su informe tiene una sección de limitaciones? ¿Qué información no pudo obtener?"
 - "¿En qué parte de su informe constan los documentos que respaldan esta conclusión?" (contenido mínimo del informe, Resolución 216-2024, art. 39.4).
+- "En su conclusión usted califica la operación como lavado de activos. ¿Le corresponde a un perito financiero tipificar delitos?"
+- "Usted no obtuvo los estados de cuenta de esa cuenta, ¿verdad? ¿Por qué su conclusión no es una opinión limitada?"
+- "Usted no justificó todos los gastos, sino los que consideró representativos. ¿Quién eligió esos gastos?"
+- "¿Elaboró un programa metodológico de su investigación? ¿Consta en el expediente?"
 - "¿Su informe identifica alguna actividad delictiva concreta de la que provengan los fondos, o solo una diferencia entre ingresos y patrimonio?"
 
 La última pregunta, como vimos en el capítulo 4, es la más importante de todas.
@@ -273,6 +297,8 @@ Castello Rojas, J. R., y Segovia Carrillo, J. E. (2015). *Manual de prevención 
 Fiscalía General del Estado. (2021). *Manual de lavado de activos: Un acercamiento al delito y parámetros metodológicos de investigación*. Dirección de Estudios Penales [el documento no indica la fecha de emisión].
 
 Márquez Arcila, R. H. (2018). *Auditoría forense*. Instituto Mexicano de Contadores Públicos [citado a través de Fiscalía General del Estado, 2021].
+
+Pan American Development Foundation [PADF]. (s. f.). *Manual estratégico de investigación financiera y patrimonial*. Proyecto de creación de capacidades del sector judicial ecuatoriano para combatir la delincuencia transnacional y el narcotráfico, con apoyo de la Oficina Internacional de Asistencia Antinarcóticos y Cumplimiento de la Ley (INL) y aportes de la Unidad contra el Lavado de Activos de la Fiscalía General del Estado [el documento no indica la fecha de emisión].
 
 **Normativa**
 

@@ -112,6 +112,8 @@ En un juicio de lavado, la Fiscalía suele presentar cuatro clases de testigos t
 
 Sobre el analista de la UAFE, recordemos que su identidad es reservada y que su testimonio puede rendirse por videoconferencia con distorsión de imagen y voz, con las preguntas canalizadas por el juez (capítulo 4, sección 4.6.2). La defensa debe insistir en que esa reserva protege la identidad del analista, no su método: las preguntas sobre las fuentes, las bases de datos y los criterios usados deben permitirse. Si el tribunal las restringe, conviene objetar y dejar constancia expresa, porque esa constancia será la base del recurso.
 
+Sobre el agente investigador hay un punto adicional. El manual estratégico con el que se forma a los investigadores financieros recomienda que las entrevistas las haga personal "que sepa leer el lenguaje corporal del entrevistado" (PADF, s. f., p. 66). Esa idea no tiene respaldo científico. Los Principios Méndez advierten que a menudo se afirma, erróneamente, que es posible detectar la mentira por el comportamiento no verbal, y concluyen que las respuestas emocionales, el lenguaje corporal y las respuestas fisiológicas "son indicadores poco fiables" (Principios Méndez, 2021, párr. 28). Si el agente funda su valoración de una versión en el nerviosismo, la mirada o los gestos del procesado o de un testigo, la defensa debe lograr que lo reconozca y señalar que esa valoración no es conocimiento técnico, sino una impresión personal.
+
 Y una regla general para todos: **en el contraexamen no se pregunta lo que no se sabe**. El contraexamen sirve para que el testigo reconozca los límites de su trabajo, no para descubrir información nueva. Cada pregunta debe tener una sola respuesta posible, y esa respuesta debe estar respaldada por un documento que la defensa tenga a la mano.
 
 ### 10.5.4. Los testigos y documentos de la defensa
@@ -216,6 +218,10 @@ La defensa no necesitó discutir cada depósito. Le bastó con mostrar que la Fi
 - [ ] ¿Mi alegato de clausura responde a la pregunta anunciada en la apertura?
 
 ## Referencias
+
+Pan American Development Foundation [PADF]. (s. f.). *Manual estratégico de investigación financiera y patrimonial*. Proyecto de creación de capacidades del sector judicial ecuatoriano para combatir la delincuencia transnacional y el narcotráfico, con apoyo de la Oficina Internacional de Asistencia Antinarcóticos y Cumplimiento de la Ley (INL) y aportes de la Unidad contra el Lavado de Activos de la Fiscalía General del Estado [el documento no indica la fecha de emisión].
+
+Principios sobre Entrevistas Efectivas para Investigación y Recopilación de Información [Principios Méndez]. (2021). Iniciativa de Principios sobre Entrevistas Efectivas para Investigación y Recopilación de Información.
 
 **Normativa**
 

@@ -110,6 +110,10 @@ En los casos de lavado, las diligencias de descargo más útiles son las que doc
 5. **Asistencia penal internacional** cuando los fondos vienen del exterior, para acreditar su origen.
 6. **La pericia contable y patrimonial de parte** (capítulo 9).
 
+A estas diligencias conviene sumar dos pedidos que suelen olvidarse, y que se apoyan en el material con que se capacita a los investigadores de la propia Fiscalía:
+- **El programa de trabajo del analista financiero.** El *Manual estratégico de investigación financiera y patrimonial* indica que el analista elabora un Programa Metodológico de Investigación Financiera (PMIF), que sirve como registro histórico de cómo orientó su trabajo y permite establecer si agotó o no cada tarea (PADF, s. f., pp. 61-62). Si existe, la defensa debe pedir acceso a él, porque muestra las líneas abandonadas y las fuentes que no se consultaron. Si no existe, el informe final carece del soporte que el propio manual considera necesario para verificarlo.
+- **La información bancaria completa.** El mismo manual recomienda requerir el expediente bancario íntegro: formularios de apertura, firmas autorizadas, cheques por ambos lados, cuentas canceladas o inactivas, y movimientos antes, durante y después de los hechos; y recomienda pedir el significado de las siglas que cada banco usa en sus estados de cuenta (pp. 89-90). La defensa puede pedir lo mismo. La información parcial produce conclusiones parciales, y los movimientos posteriores al periodo suelen mostrar el pago de un préstamo o la devolución de un dinero ajeno.
+
 ### 8.5.3. La pericia de parte
 
 Lo desarrollo en el capítulo 9, pero lo anticipo aquí porque en la investigación previa es donde tiene más valor: **la pericia de parte debe encargarse desde el inicio**. En esta fase todavía puede influir en la decisión de la Fiscalía de formular o no cargos, y en la cuantía que imputará. Después, solo sirve para contradecir.
@@ -233,6 +237,8 @@ La investigación previa no es la antesala del proceso: para la defensa, es el p
 - [ ] ¿Hubo filtraciones a la prensa que documentar?
 
 ## Referencias
+
+Pan American Development Foundation [PADF]. (s. f.). *Manual estratégico de investigación financiera y patrimonial*. Proyecto de creación de capacidades del sector judicial ecuatoriano para combatir la delincuencia transnacional y el narcotráfico, con apoyo de la Oficina Internacional de Asistencia Antinarcóticos y Cumplimiento de la Ley (INL) y aportes de la Unidad contra el Lavado de Activos de la Fiscalía General del Estado [el documento no indica la fecha de emisión].
 
 Villacreses, J. y Herrera, W. (2023). El lavado de activos en la legislación penal ecuatoriana: Estudio de caso. *Revista Lex*, *6*(21), 212-221. https://revistalex.org
 
