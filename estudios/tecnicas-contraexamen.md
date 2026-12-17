@@ -22,7 +22,14 @@ de Irving Younger. Se cita la doctrina; no se reproduce su texto.
    telefónico completo. Cada pregunta debe entenderse sola, sin depender de la anterior.
 6. **Saber la respuesta antes de preguntar.** Si no se sabe qué responderá, no se pregunta, o se formula
    de modo que cualquier respuesta sirva (ver regla 9).
-7. **No discutir con el testigo ni pedirle que acepte la conclusión.** La conclusión se dice en el alegato.
+7. **No discutir con el testigo ni pedirle que acepte la conclusión jurídica, pero sí hacer visible la
+   contradicción en la sala.** En Ecuador el juez se forma criterio mientras escucha: la contradicción tiene que
+   verse en el momento, no solo en el alegato. Secuencia: (1) fijar lo que el testigo escribió en un lugar;
+   (2) fijar lo que escribió en el otro; (3) pedir que se le ponga a la vista la foja y que la lea en voz alta;
+   (4) pregunta de contraste con sus propias palabras ("Es decir, donde la víctima dice 'depósito', su
+   conclusión dice 'transferencia'"); (5) no preguntar por qué y pasar al siguiente punto. Si objetan la
+   de contraste por argumentativa: "En la foja X consta A, y en la foja Y consta B, ¿correcto?". La
+   calificación jurídica (falta de dolo, nulidad, falta de mismidad) queda para el alegato.
 8. **No hacer la pregunta de más.** Cuando se obtiene el punto, se pasa al siguiente o se termina.
 9. **Preguntas de "doble salida" solo sobre lo que el testigo trató.** Sirven cuando el informe o el examen
    directo tocaron el punto (p. ej., el perito describe su método y se le pide confirmar el que consignó).
