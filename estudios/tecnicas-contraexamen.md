@@ -24,9 +24,15 @@ de Irving Younger. Se cita la doctrina; no se reproduce su texto.
    de modo que cualquier respuesta sirva (ver regla 9).
 7. **No discutir con el testigo ni pedirle que acepte la conclusión.** La conclusión se dice en el alegato.
 8. **No hacer la pregunta de más.** Cuando se obtiene el punto, se pasa al siguiente o se termina.
-9. **Preguntas de "doble salida" para verificaciones.** Ej.: "Para elaborar su informe, ¿pudo verificar si
-   existía autorización judicial…?" — si dice *no*, se gana; si dice *sí*, se sigue: "Pero esa autorización
-   no consta en el punto 3 de su informe, ¿verdad?".
+9. **Preguntas de "doble salida" solo sobre lo que el testigo trató.** Sirven cuando el informe o el examen
+   directo tocaron el punto (p. ej., el perito describe su método y se le pide confirmar el que consignó).
+   No se usan para preguntar por algo que el informe no menciona (ver regla 10).
+10. **Solo sobre lo que el testigo dijo, escribió o hizo.** Al testigo de la contraparte no se le pregunta por
+    lo que su informe, su parte o su examen directo no dicen ("su informe no menciona…", "usted no verificó…",
+    "no existe acta de…"): la Fiscalía lo objeta por salir del ámbito y el juez suele aceptarlo. Cada pregunta
+    se ancla en una afirmación concreta del documento o del directo (cita textual, dato, fecha, foja).
+    Las omisiones, los vacíos y las contradicciones con otras pruebas se reservan para el alegato, en una
+    sección "Lo que los informes no dicen" del banco.
 
 ## 2. Estructura (método de capítulos)
 
