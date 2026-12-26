@@ -4,8 +4,8 @@ const lines=fs.readFileSync(src,'utf8').split('\n').filter(l=>l.trim()!=='');
 function runs(t){return t.split(/(\*\*[^*]+\*\*|\*[^*]+\*)/).filter(Boolean).map(s=>s.startsWith('**')?new d.TextRun({text:s.slice(2,-2),bold:true}):s.startsWith('*')&&s.length>2?new d.TextRun({text:s.slice(1,-1),italics:true}):new d.TextRun(s));}
 const ps=[];let sig=false;
 for(let l of lines){
-  if(l.trim()==='&nbsp;'){ps.push(new d.Paragraph({spacing:{before:1200}}));sig=true;continue;}
-  if(l.startsWith('____')){ps.push(new d.Paragraph({children:[new d.TextRun('_______________________________')],spacing:{before:sig?600:0,after:0}}));continue;}
+  if(l.trim()==='&nbsp;'){ps.push(new d.Paragraph({spacing:{before:1200},keepNext:true}));sig=true;continue;}
+  if(l.startsWith('____')){ps.push(new d.Paragraph({children:[new d.TextRun('_______________________________')],spacing:{before:sig?600:0,after:0},keepNext:sig}));continue;}
   const h=l.match(/^## (.*)$/);
   if(h){ps.push(new d.Paragraph({children:[new d.TextRun({text:h[1],bold:true,size:26,color:'1F3864'})],spacing:{before:280,after:140},keepNext:true,border:{bottom:{style:d.BorderStyle.SINGLE,size:4,color:'1F3864',space:2}}}));continue;}
   let indent;
@@ -14,7 +14,7 @@ for(let l of lines){
   else if(/^\d+\. /.test(l)) indent={left:360};
   const isHead=/^\*\*[A-ZÁÉÍÓÚÑ]+\.-/.test(l)||l.startsWith('**SEÑOR')||l.startsWith('**Juicio');
   ps.push(new d.Paragraph({children:runs(l),alignment:sig?d.AlignmentType.LEFT:d.AlignmentType.JUSTIFIED,
-    spacing:sig?{after:0}:{after:120,line:360},indent,keepNext:isHead}));
+    spacing:sig?{after:0}:{after:120,line:360},indent,keepNext:isHead||sig}));
 }
 const LOGO=process.env.LOGO;
 let headers,footers;
