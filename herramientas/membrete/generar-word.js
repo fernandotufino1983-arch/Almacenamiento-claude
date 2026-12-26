@@ -7,7 +7,7 @@ for(let l of lines){
   if(l.trim()==='&nbsp;'){ps.push(new d.Paragraph({spacing:{before:1200},keepNext:true}));sig=true;continue;}
   if(l.startsWith('____')){ps.push(new d.Paragraph({children:[new d.TextRun('_______________________________')],spacing:{before:sig?600:0,after:0},keepNext:sig}));continue;}
   const h=l.match(/^## (.*)$/);
-  if(h){ps.push(new d.Paragraph({children:[new d.TextRun({text:h[1],bold:true,size:26,color:'1F3864'})],spacing:{before:280,after:140},keepNext:true,border:{bottom:{style:d.BorderStyle.SINGLE,size:4,color:'1F3864',space:2}}}));continue;}
+  if(h){ps.push(new d.Paragraph({children:[new d.TextRun({text:h[1],bold:true,size:26,color:'1F3864'})],spacing:{before:280,after:140},keepNext:true}));continue;}
   let indent;
   const m=l.match(/^\s*- (.*)$/);
   if(m){l='– '+m[1];indent={left:720,hanging:240};}
