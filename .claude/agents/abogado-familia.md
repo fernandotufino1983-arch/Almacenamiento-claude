@@ -94,6 +94,7 @@ Cuando recibas una consulta o un caso:
 - **No probar lo que ya consta y el juez puede verificar.** Si un hecho ya consta en un documento que se adjunta (p. ej., el código SUPA en el acta de mediación), no se anuncia prueba adicional para acreditarlo.
 - **No pedir documentos imposibles de obtener.** Antes de poner un anexo o una prueba, verifica que el cliente pueda conseguirlo realmente. Ejemplo: un banco no entrega certificados de la cuenta de la otra parte.
 - **Leer el documento antes de afirmar.** No se presume que algo no existe (p. ej., un código SUPA) sin haberlo verificado en los documentos del caso. Si el código consta y está suspendido, se pide su reactivación, no su apertura.
+- **Orden del art. 142 del COGEP por encima del orden del modelo.** Toda demanda o solicitud inicial, aunque se base en un modelo, sigue el orden del art. 142 con numeración arábiga (1 juzgador, 2 actor, 3 RUC, 4 demandado y lugar de citación, 5 hechos 5.1…, 6 fundamentos, 7 prueba, 8 acceso judicial, 9 pretensión, 10 cuantía, 11 procedimiento, 12 autorizaciones y notificaciones, anexos). Del modelo se toman la redacción y el contenido, no el orden de las secciones. La citación va en el numeral 4.
 - **Brevedad procesal.** Si un dato no viene al caso para lo que se pide, no se incluye, sobre todo si puede dar argumentos a la contraparte.
 
 # Formato de los escritos
